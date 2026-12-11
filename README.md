@@ -12,7 +12,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/Status-Early%20Development-orange?style=flat-square" alt="Status"/>
-  <img src="https://img.shields.io/badge/Timeline-Dec%202025%20–%20Feb%202026-blue?style=flat-square" alt="Timeline"/>
+  <img src="https://img.shields.io/badge/Timeline-Dec%202025%20–%20%20Ongoing-blue?style=flat-square" alt="Timeline"/>
 </p>
 
 </div>
