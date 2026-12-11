@@ -68,10 +68,14 @@ The interface is kept **simple and user-friendly**, so even non-technical users 
 | 🔐 Login | 📝 Sign Up |
 |:--:|:--:|
 | <img src="assets/img1.png" alt="Login Page" width="400"/> | <img src="assets/img2.png" alt="Signup Page" width="400"/> |
-
-| 📤 Image Upload | 📊 Prediction Result |
+ 
+| 🏠 Dashboard | 📤 Image Upload |
 |:--:|:--:|
-| <img src="assets/img3.png" alt="Upload Page" width="400"/> | <img src="assets/img6.png" alt="Result Page" width="400"/> |
+| <img src="assets/img3.png" alt="Dashboard" width="400"/> | <img src="assets/img4.png" alt="Upload Page" width="400"/> |
+ 
+| 📊 Image Selection | 💊 Results |
+|:--:|:--:|
+| <img src="assets/img5.png" alt="Result Page" width="400"/> | <img src="assets/img6.png" alt="Prevention Suggestions" width="400"/> |
 
 </div>
 
